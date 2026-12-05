@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A real-time weather dashboard to check weather conditions in any city.">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>☀ Weather Dashboard</h1>
+            <p>Get real-time weather updates for any city</p>
+        </header>
+
+        <section class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                aria-label="Enter city name"
+            >
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <section class="weather-card" id="weatherCard" hidden>
+
+            <div class="location">
+                <h2 id="cityName">City</h2>
+                <p id="countryName">Country</p>
+                <p id="date"></p>
+            </div>
+
+            <div class="main-weather">
+                <div id="weatherIcon" class="weather-icon">☀️</div>
+                <h2 id="temperature">--°C</h2>
+                <p id="description">Weather condition</p>
+                <p id="feelsLike">Feels like --°C</p>
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail">
+                    <span>💨</span>
+                    <h3>Wind Speed</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <h3>Apparent Temp</h3>
+                    <p id="apparentTemp">--°C</p>
+                </div>
+
+                <div class="detail">
+                    <span>☁️</span>
+                    <h3>Cloud Cover</h3>
+                    <p id="cloudCover">--%</p>
+                </div>
+
+            </div>
+
+            <p class="updated" id="updated"></p>
+
+        </section>
+
+        <footer>
+            <p>Weather data powered by Open-Meteo API</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
